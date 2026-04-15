@@ -1,0 +1,23 @@
+START
+
+Define function fact(n)
+   IF n == 0 OR n == 1
+      RETURN 1
+   ELSE
+      RETURN N * fact(n - 1)
+ 
+End function
+
+TRY
+ INPUT n
+
+ IF number < 0
+     PRINT "Error: negative numbers not allowed!!"
+ ELSE
+     result = fact(n)
+     PRINT result
+ CATCH invalid input
+     PRINT "Error: Not an integer!!"
+
+END
+       

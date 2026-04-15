@@ -1,0 +1,24 @@
+START
+
+DEFINE function fib(n)
+    IF n == 0
+        RETURN 0
+    ELSE IF n == 1
+        RETURN 1
+    ELSE
+        RETURN fib(n-1) + fib(n-2)
+END FUNCTION
+
+TRY
+    INPUT number
+
+    IF number < 0
+        PRINT "Error: Negative numbers not allowed"
+    ELSE
+        result = fib(number)
+        PRINT result
+
+CATCH invalid input
+    PRINT "Error: Enter a valid integer"
+
+END

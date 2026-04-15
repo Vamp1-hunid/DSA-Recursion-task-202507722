@@ -1,0 +1,4 @@
+This repository contains 6 different files
+1. Python files for both the factorial and fibanocci operations
+2. 2 Draw.io files for the workflows
+3. 2 Txt files for their pseudo codes
